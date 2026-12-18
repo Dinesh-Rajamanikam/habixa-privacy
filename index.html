@@ -21,8 +21,11 @@ h1{
     border-bottom:2px solid #ddd;
     padding-bottom:10px;
 }
-p{
+p,ul{
     margin:10px 0;
+}
+li{
+    margin:6px 0;
 }
 </style>
 
@@ -32,74 +35,101 @@ p{
 
 <h1>Privacy Policy for Habixa</h1>
 
-<p><strong>Last Updated:</strong> July 30, 2026</p>
+<p><strong>Last Updated:</strong> December 18, 2026</p>
 
 <h2>Overview</h2>
 
 <p>
-Habixa is an offline-first habit tracking application designed to help users build and maintain positive habits.
+Habixa is a privacy-focused, offline-first habit tracking application designed to help users build positive routines and break bad habits.
 </p>
 
 <p>
-Your privacy is important to us. Habixa does not collect, store, transmit, or sell any personal information.
+Your privacy is important to us. Habixa does not require a Habixa account, does not show ads, and never sells or shares your personal information with advertisers or data brokers.
 </p>
 
-<h2>Information Collection</h2>
+<h2>Information Collection &amp; Local Storage</h2>
 
 <p>
-Habixa does not collect any personally identifiable information.
-</p>
-
-<p>
-All habit data, streaks, settings, and related information are stored locally on your device.
-</p>
-
-<h2>Data Storage</h2>
-
-<p>
-All data created within Habixa remains on your device and is never uploaded to any server operated by the developer.
+All habit names, icons, goals, schedules, guided routines, completion logs, daily mood entries, reflection notes, streak shields, and preferences are stored locally on your device using Android local storage (<code>SharedPreferences</code>).
 </p>
 
 <p>
-The application functions entirely offline and does not require an account.
-</p>
-
-<h2>Backups and Exports</h2>
-
-<p>
-Habixa may allow users to export or back up their data.
+Habixa does not operate any developer backend server and never uploads your plaintext habit titles, notes, or mood logs to us.
 </p>
 
 <p>
-Any exported files are generated only when explicitly requested by the user and are stored or shared according to the user's actions and device settings.
+If you enable <strong>Remember securely on this device</strong> for cloud backup encryption, your backup passphrase is stored locally on your device using encrypted hardware-backed storage (Android KeyStore).
 </p>
+
+<h2>Anonymous Diagnostics &amp; Analytics</h2>
+
+<p>
+To monitor app stability and fix crashes, Habixa uses <strong>Google Firebase (Crashlytics and Analytics)</strong> solely to collect anonymous crash stack traces, device diagnostics, and non-personal feature interaction counts (for example, anonymized screen views or completion counts without any habit titles, notes, or user identifiers).
+</p>
+
+<ul>
+    <li><strong>Opt-Out Anytime:</strong> You can disable crash reporting and analytics at any time under <strong>Settings &rarr; Preferences &rarr; Anonymous Diagnostics</strong>.</li>
+    <li><strong>No Advertising IDs:</strong> Habixa explicitly removes Google Advertising ID (<code>AD_ID</code>) and AdServices tracking permissions and disables SSAID analytics collection.</li>
+</ul>
+
+<h2>Backups, Exports &amp; Optional Google Drive Sync</h2>
+
+<p>
+Habixa works completely offline by default, and gives you optional tools to safeguard or export your data:
+</p>
+
+<ul>
+    <li><strong>Local JSON &amp; CSV Exports:</strong> Exported files are generated only when explicitly requested by you via your device's standard share sheet.</li>
+    <li><strong>Shareable Progress Cards:</strong> When you share a streak or weekly summary card image, you can hide habit titles with a single tap before sharing.</li>
+    <li><strong>Optional Encrypted Google Drive Backup:</strong> If you opt in under <strong>Settings &rarr; Data &amp; Backup</strong>, Habixa uses <strong>Google Sign-In</strong> (account email) and the restricted <code>https://www.googleapis.com/auth/drive.appdata</code> scope solely to save and restore an encrypted snapshot inside your personal, hidden Google Drive app folder.</li>
+    <li><strong>Zero-Knowledge Encryption:</strong> Cloud backups are encrypted on your device using <code>PBKDF2-HMAC-SHA256</code> and <code>AES-256-GCM</code> with a passphrase only you know before upload. Neither the developer nor Google can read your backup contents or reset a forgotten passphrase.</li>
+</ul>
+
+<h2>Security &amp; Permissions</h2>
+
+<ul>
+    <li><strong>Biometric App Lock:</strong> Optional fingerprint or face unlock is processed entirely by your device's operating system; Habixa receives only a pass/fail result and never accesses biometric templates.</li>
+    <li><strong>Notifications &amp; Alarms:</strong> Used locally to deliver habit reminders, reschedule reminders after device reboot, and prompt evening check-ins.</li>
+    <li><strong>Storage Access:</strong> Used on older Android versions only when manually importing or exporting backup files. Photo and video media permissions are explicitly removed.</li>
+</ul>
 
 <h2>Third-Party Services</h2>
 
 <p>
-Habixa does not use third-party analytics, advertising networks, tracking services, or cloud storage providers to collect user data.
+Habixa uses third-party services strictly for the limited purposes described above:
 </p>
 
-<h2>Data Responsibility</h2>
+<ul>
+    <li><strong>Google Firebase (Crashlytics &amp; Analytics):</strong> Anonymous crash diagnostics and non-personal usage counts when enabled in Settings.</li>
+    <li><strong>Google Sign-In &amp; Google Drive API (<code>drive.appdata</code>):</strong> Optional authentication and private app-folder storage only when you connect Encrypted Cloud Backup.</li>
+</ul>
 
 <p>
-Because all data is stored locally, users are responsible for maintaining backups of their information. Device loss, damage, resets, or hardware failures may result in data loss.
+Habixa does not integrate advertising SDKs, data brokers, or cross-app tracking networks.
 </p>
 
+<h2>Data Responsibility &amp; Deletion</h2>
+
 <p>
-We recommend creating regular exports or backups when available.
+You remain in full control of your data:
 </p>
+
+<ul>
+    <li><strong>Local Deletion:</strong> Use <strong>Settings &rarr; Data &amp; Backup &rarr; Erase Everything</strong> to permanently delete all local habits, logs, moods, widgets, and preferences.</li>
+    <li><strong>Cloud Disconnect:</strong> Disconnect Google Drive anytime in Settings or revoke Habixa access from your Google Account security settings.</li>
+    <li>Because local and client-encrypted data cannot be decrypted without your device/passphrase, we recommend keeping regular exports or securely storing your backup passphrase.</li>
+</ul>
 
 <h2>Children's Privacy</h2>
 
 <p>
-Habixa: Habit Tracker & Reminder does not knowingly collect personal information from anyone, including children under the age of 13.
+Habixa: Habit Tracker &amp; Reminder is intended for a general audience and does not knowingly collect personal information from anyone, including children under the age of 13.
 </p>
 
 <h2>Changes to This Privacy Policy</h2>
 
 <p>
-This Privacy Policy may be updated from time to time. Any updates will be published on this page with a revised <strong>Last Updated</strong> date.
+This Privacy Policy may be updated from time to time as new features are introduced. Any updates will be published on this page with a revised <strong>Last Updated</strong> date.
 </p>
 
 <h2>Contact</h2>
